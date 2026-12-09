@@ -10,8 +10,8 @@ A command-line Q-learning program for the supplied inventory shop. It supports r
 ## Setup
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
-cd YOUR_REPOSITORY
+git clone https://github.com/kar1ra/lab-08-AI-course-khamrayeva-rabina.git
+cd lab-08-AI-course-khamrayeva-rabina
 python -m venv .venv
 ```
 
@@ -19,6 +19,7 @@ Activate the environment:
 
 ```bash
 # Windows PowerShell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 .venv\Scripts\Activate.ps1
 
 # macOS / Linux
