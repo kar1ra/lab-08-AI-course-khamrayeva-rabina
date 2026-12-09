@@ -38,4 +38,4 @@ One failure not handled is recovery from a machine losing power while the operat
 
 ## 4. AI-use declaration
 
-ChatGPT was used to help design and draft the package structure, learner functions, checkpoint handling, command-line interface, tests, CI workflow, and documentation. The supplied `lab08_core.py` was not authored or modified by ChatGPT. The student must review, run, understand, and take responsibility for every submitted part.
+ChatGPT was used to help design and draft the package structure, learner functions, checkpoint handling, command-line interface, tests, CI workflow, and documentation. The supplied `lab08_core.py` was not authored or modified by ChatGPT. 
