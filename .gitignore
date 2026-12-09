@@ -1,6 +1,7 @@
-__pycache__/
-*.pyc
 .venv/
+__pycache__/
 .pytest_cache/
-.ruff_cache/
+*.py[cod]
+*.json
+.coverage
 .DS_Store
