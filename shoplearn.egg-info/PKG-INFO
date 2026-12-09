@@ -1,6 +1,0 @@
-Metadata-Version: 2.1
-Name: shoplearn
-Version: 1.0.0
-Summary: Resumable tabular reinforcement learning for an inventory shop
-Requires-Python: <3.13,>=3.12
-Requires-Dist: numpy==2.1.3
